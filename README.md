@@ -1,7 +1,7 @@
 # Flux
 Web pública, documentación y distribución de Flux.
 
-Sitio: https://auralix-studio.github.io/flux/
+Sitio: https://flux.auralix.dev/
 Publicaciones: https://github.com/Auralix-Studio/flux/releases
 
 ## Estructura
